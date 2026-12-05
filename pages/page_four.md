@@ -32,7 +32,7 @@ AI is here to stay. Thus, it would not be possible to prevent scammers from usin
 While it seems unrealistic to eliminate fake websites and prevent scammers from generating pictures using AI, there is still something we can do. Hence, the most effective defence against AI scams is to create awareness and educate consumers to spot this AI-generated content. Though it is easier said than done, there are some specific errors to look out for in AI-generated images. According to SECOM (n.d.), this includes examining things such as image complexity, anatomical inconsistencies, stylistic artifacts, and physics/perspective errors. To sum up, AI scams by creating, among others, fake websites including AI-generated images have come to stay. However, we as consumers can take precautions to minimise the success of scammers by educating ourselves and paying attention to our online habits. Finally, AI is widely adopted by companies globally as part of different operations, including content creation, making companies dependent on the very same AI tools that scammers can use to delude people, constituting the major paradox of AI. 
 
 
-# References
+## References
 
 Barton, C. A. (2024, 9 May). Enormt netværk af kinesiske webshops har snydt tusindvis af danskere. TV2. https://nyheder.tv2.dk/business/2024-05-08-enormt-netvaerk-af-kinesiske-webshops-har-snydt-tusindvis-af-danskere
 
