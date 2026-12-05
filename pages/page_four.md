@@ -30,3 +30,16 @@ The recent AI revolution has provided humanity with vast opportunities in many a
 AI is here to stay. Thus, it would not be possible to prevent scammers from using AI to produce fake content to mislead and cheat consumers. The only way to effectively limit the number of AI scam websites and reduce the creation of fake images is to remove the features facilitating it. However, this would be impossible in practice as AI has become such an integrated part of contemporary society and intertwined with people’s personal and professional lives in countless ways. Hence, around 78% of global companies report using AI in their operations in 2026 (Haim, 2026). In connection with this, generative AI is widely used for content creation and creativity, including drafting texts and creating images (Haim, 2026). Consequently, if the options to use AI for generating content were removed, it would affect people and companies on a massive scale. So, even though removing the options to create content using AI would probably have a positive effect in minimising scams, it would, at the same time, undermine many companies’ business strategies and daily operations.
 
 While it seems unrealistic to eliminate fake websites and prevent scammers from generating pictures using AI, there is still something we can do. Hence, the most effective defence against AI scams is to create awareness and educate consumers to spot this AI-generated content. Though it is easier said than done, there are some specific errors to look out for in AI-generated images. According to SECOM (n.d.), this includes examining things such as image complexity, anatomical inconsistencies, stylistic artifacts, and physics/perspective errors. To sum up, AI scams by creating, among others, fake websites including AI-generated images have come to stay. However, we as consumers can take precautions to minimise the success of scammers by educating ourselves and paying attention to our online habits. Finally, AI is widely adopted by companies globally as part of different operations, including content creation, making companies dependent on the very same AI tools that scammers can use to delude people, constituting the major paradox of AI. 
+
+
+# References
+
+Barton, C. A. (2024, 9 May). Enormt netværk af kinesiske webshops har snydt tusindvis af danskere. TV2. https://nyheder.tv2.dk/business/2024-05-08-enormt-netvaerk-af-kinesiske-webshops-har-snydt-tusindvis-af-danskere
+
+Haim, I. (2026, June 29). AI in 2026: How many companies are really using it? (Stats & trends revealed). https://elementor.com/blog/ai-how-many-companies-are-really-using-it/
+
+Lenschow, H. (2026, 17 November). Danskerne har allerede anmeldt flere formodede svindelbutikker i 2026 end i hele 2025. Avisen.dk. https://www.avisen.dk/falske-webshops-eksploderer-op-mod-black-friday_845269.aspx
+
+Lichscheidt, E. (2025, 5 June). Det vrimler med falske danske butikker: Farlige produkter markedsført som dansk kvalitet. DR.  https://www.dr.dk/nyheder/penge/kontant/det-vrimler-med-falske-danske-butikker-farlige-produkter-markedsfoert-som
+
+SECOM. (n.d.). How to spot AI-generated images: A guide to identifying fake photos. https://secom.plc.uk/blog/how-to-spot-ai-generated-images/
