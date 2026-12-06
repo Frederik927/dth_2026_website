@@ -78,6 +78,10 @@ header nav a {
   height: 40vh;
 }
 
+#pageHero h1 { 
+  color: rgb(205, 144, 52);
+}
+
 #bannerShadow {
   background-color: rgba(160, 213, 240, 0.447);
   height: 100%;
