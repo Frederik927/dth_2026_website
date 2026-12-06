@@ -253,6 +253,12 @@ main img {
 
 #page_one h1 { color: green ;}
 
+#page_two h1 { color: var(--red);}
+
+#page_three h1 { color: var(--blue);}
+
+#page_four h1 { color: var(--purple);}
+
 #totalCount {
   align-self: center;
   margin: 0;
