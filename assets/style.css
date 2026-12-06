@@ -140,7 +140,7 @@ h1 {
 
 .carouselBtn:hover {
   cursor: pointer;
-  color: var(--green);
+  color: var(--blue);
   transform: scale(1.3);
 }
 
