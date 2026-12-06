@@ -243,7 +243,7 @@ main img {
   transform: scale(1);
 }
 
-#page_one h2 { color: var(--green); }
+#page_one h2 { color: green ; }
 
 #page_two h2 { color: var(--red); }
 
