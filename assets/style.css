@@ -46,7 +46,7 @@ section {
 }
 
 header nav a {
-  color: #9de38c;
+  color: var(--blue);
 }
 
 #navBar>a {
