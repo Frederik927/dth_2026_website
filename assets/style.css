@@ -44,6 +44,10 @@ section {
   justify-content: space-between;
 }
 
+header nav a {
+  color: #9de38c;
+}
+
 #navBar>a {
   align-self: center;
   transition: ease-in-out, 0.3s;
